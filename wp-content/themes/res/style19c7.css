@@ -43,6 +43,18 @@ div#nav-logo {
 .underline-1 {
   text-underline-offset: 0.25rem;
 }
+/* Hidden on screen. */
+.print-logo {
+  display: none;
+}
+
+@page {
+  /* margin box at top right showing page number */
+  margin-top: 20mm;
+  @top-right {
+    content: "Page--- " counter(pageNumber);
+  }
+}
 section.menu-category {
   display: flex;
   flex-direction: column;
@@ -66,6 +78,9 @@ section.menu-category {
 }
 .classic-category__title .rm-menu-inline-logo {
   max-width: 15%;
+}
+.has-badges .rm-menu-inline-logo {
+  max-height: 16px;
 }
 
 .item__name .rm-menu-inline-logo {
@@ -381,7 +396,4 @@ html[lang="en"] .item__badge-en {
 .item__badge--vegetarian {
   background: #eaf6ec;
   color: #2c773a;
-}
-.del {
-  display: none !important;
 }

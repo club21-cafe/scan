@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-US">
-  <!-- Mirrored from http://c213.local/ by HTTrack Website Copier/3.x [XR&CO], Wed, 18 Nov 2026 23:21:37 GMT -->
+  <!-- Mirrored from https://club21-cafe.github.io/scan/ by HTTrack Website Copier/3.x [XR&CO], Mon, 14 Dec 2026 17:44:54 GMT -->
   <!-- Added by HTTrack --><meta
     http-equiv="content-type"
     content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
@@ -10,6 +10,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Club21 Cafe &#8211; Enjoy The Mood</title>
+    <meta name="robots" content="max-image-preview:large" />
+    <link rel="dns-prefetch" href="http://cdn.jsdelivr.net/" />
+    <link rel="dns-prefetch" href="http://cdnjs.cloudflare.com/" />
+    <!-- Open Graph -->
     <meta name="robots" content="max-image-preview:large" />
     <link rel="dns-prefetch" href="http://cdn.jsdelivr.net/" />
     <link rel="dns-prefetch" href="http://cdnjs.cloudflare.com/" />
@@ -38,8 +42,8 @@
       content="Good food, great drinks, and even better vibes! ☕🍔🍹 Explore our menu, find your favorites, and Enjoy The Mood at Club21 Café!" />
     <meta
       name="twitter:image"
-      content="https://club21-cafe.github.io/scan/wp-content/uploads/2026/11/Club21-Arabic-Drinks-Menu-App-Poster-sm.jpg" />
-    <style id="wp-img-auto-sizes-contain-inline-css">
+      content="https://club21-cafe.github.io/scan/wp-content/uploads/2026/11/Club21-Arabic-Drinks-Menu-App-Poster-sm.jpg" /><style
+      id="wp-img-auto-sizes-contain-inline-css">
       img:is([sizes="auto" i], [sizes^="auto," i]) {
         contain-intrinsic-size: 3000px 1500px;
       }
@@ -66,6 +70,22 @@
         --wp-block-synced-color--rgb: 122, 0, 223;
         --wp-bound-block-color: var(--wp-block-synced-color);
         --wp-editor-canvas-background: #ddd;
+        --wp-admin-theme-color: #3858e9;
+        --wp-admin-theme-color--rgb: 56, 88, 233;
+        --wp-admin-theme-color-darker-10: #2145e6;
+        --wp-admin-theme-color-darker-10--rgb:
+          33.0384615385, 68.7307692308, 230.4615384615;
+        --wp-admin-theme-color-darker-20: #183ad6;
+        --wp-admin-theme-color-darker-20--rgb:
+          23.6923076923, 58.1538461538, 214.3076923077;
+        --wp-admin-border-width-focus: 2px;
+      }
+      @media (min-resolution: 192dpi) {
+        :root {
+          --wp-admin-border-width-focus: 1.5px;
+        }
+      }
+      body.admin-color-fresh {
         --wp-admin-theme-color: #007cba;
         --wp-admin-theme-color--rgb: 0, 124, 186;
         --wp-admin-theme-color-darker-10: #006ba1;
@@ -75,7 +95,7 @@
         --wp-admin-border-width-focus: 2px;
       }
       @media (min-resolution: 192dpi) {
-        :root {
+        body.admin-color-fresh {
           --wp-admin-border-width-focus: 1.5px;
         }
       }
@@ -140,6 +160,11 @@
       :root .has-text-align-right {
         text-align: right;
       }
+      :root .has-inline-color,
+      :root .has-link-color a,
+      :root .has-text-color {
+        -webkit-text-fill-color: currentColor;
+      }
       .has-fit-text {
         white-space: nowrap !important;
       }
@@ -162,12 +187,12 @@
         justify-content: space-between;
       }
       .screen-reader-text {
-        word-wrap: normal !important;
         border: 0;
         clip-path: inset(50%);
         height: 1px;
         margin: -1px;
         overflow: hidden;
+        overflow-wrap: normal !important;
         padding: 0;
         position: absolute;
         width: 1px;
@@ -289,6 +314,23 @@
           --wp-admin--admin-bar--position-offset: 0px;
         }
       }
+      @supports (not (-webkit-backdrop-filter: blur(1px))) and
+        (not (-moz-appearance: none)) {
+        mtd[columnalign="right"] {
+          text-align: -webkit-right;
+        }
+        mtd[columnalign="left"] {
+          text-align: -webkit-left;
+        }
+        menclose[notation~="top"] {
+          border-top: 0.065em solid;
+          padding-top: 0.1em;
+        }
+        menclose[notation~="bottom"] {
+          border-bottom: 0.065em solid;
+          padding-bottom: 0.1em;
+        }
+      }
 
       /*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
     </style>
@@ -403,6 +445,8 @@
         --wp--preset--font-size--medium: 20px;
         --wp--preset--font-size--large: 36px;
         --wp--preset--font-size--x-large: 42px;
+        --wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);
+        --wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);
         --wp--preset--spacing--20: 0.44rem;
         --wp--preset--spacing--30: 0.67rem;
         --wp--preset--spacing--40: 1rem;
@@ -645,46 +689,56 @@
       .has-x-large-font-size {
         font-size: var(--wp--preset--font-size--x-large) !important;
       }
+      .has-light-text-shadow {
+        text-shadow: var(--wp--preset--text-shadow--light) !important;
+      }
+      .has-strong-text-shadow {
+        text-shadow: var(--wp--preset--text-shadow--strong) !important;
+      }
       /*# sourceURL=global-styles-inline-css */
     </style>
 
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      crossorigin="anonymous" />
+      id="bootstrap-css"
+      href="../cdn.jsdelivr.net/npm/bootstrap%405.3.8/dist/css/bootstrap.minb1bb.css?ver=5.3.8"
+      media="all" />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-      integrity="..."
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer" />
-
+      id="fontawesome-css"
+      href="../cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min1e39.css?ver=6.4.2"
+      media="all" />
     <link
       rel="stylesheet"
       id="restaurant-menu-style-css"
-      href="wp-content/themes/res/stylec89f.css?ver=1.0.0--589293833"
+      href="wp-content/themes/res/style19c7.css?ver=1.0.0--1797737253"
       media="all" />
     <link
       rel="stylesheet"
       id="restaurant-menu-custom-css"
-      href="wp-content/themes/res/assets/css/menu70f5.css?ver=1.0.0-763405083"
+      href="wp-content/themes/res/assets/css/menuc4e8.css?ver=1.0.0-797332089"
       media="all" />
     <link
       rel="stylesheet"
       id="restaurant-mobile-lang-css"
-      href="wp-content/themes/res/assets/css/mobile-lang06dd.css?ver=1.0.0-1515978301"
+      href="wp-content/themes/res/assets/css/mobile-lang6558.css?ver=1.0.0-1230527993"
+      media="all" />
+    <link
+      rel="stylesheet"
+      id="restaurant-menu-christmas-css"
+      href="wp-content/themes/res/assets/css/christmase5d0.css?ver=1.0.0-326132025"
       media="all" />
     <link
       rel="stylesheet"
       id="rm-menu-design-classic-css"
-      href="wp-content/themes/res/designs/classic/style9132.css?ver=1.0.0--434926061"
+      href="wp-content/themes/res/designs/classic/stylecf37.css?ver=1.0.0--1313066739"
       media="all" />
     <link rel="https://api.w.org/" href="wp-json/index.html" /><link
       rel="EditURI"
       type="application/rsd+xml"
       title="RSD"
       href="xmlrpc0db0.php?rsd" />
-    <meta name="generator" content="WordPress 7.1.5" />
+    <meta name="generator" content="WordPress 7.2" />
     <link
       rel="icon"
       href="wp-content/uploads/2026/09/cropped-CLUB21-final-logoZZ-md-32x32.png"
@@ -700,15 +754,51 @@
       name="msapplication-TileImage"
       content="wp-content/uploads/2026/09/cropped-CLUB21-final-logoZZ-md-270x270.png" />
   </head>
+
   <body class="home blog wp-custom-logo wp-theme-res">
+    <div class="print-logo">
+      <a
+        href="index.html"
+        class="custom-logo-link"
+        rel="home"
+        aria-current="page"
+        ><img
+          width="150"
+          height="150"
+          src="wp-content/uploads/2026/09/CLUB21-final-logoZZ-md.png"
+          class="custom-logo"
+          alt="club21 cafe"
+          decoding="async"
+      /></a>
+    </div>
+
+    <div class="christmas-decorations" aria-hidden="true">
+      <div class="christmas-lights"></div>
+      <div class="christmas-snow"></div>
+    </div>
+    <div class="christmas-intro-overlay" aria-hidden="true">
+      <div class="christmas-intro-content">
+        <span>❄</span>
+        <p>Merry Christmas</p>
+        <span>✦</span>
+      </div>
+    </div>
+
     <div class="menu-design menu-design--classic" data-menu-design="classic">
       <div class="menu-design--classic classic-menu">
         <!-- =========================================
-           RESTAURANT HEADER
-           ========================================= -->
+         RESTAURANT HEADER
+         ========================================= -->
         <!-- <header class="header" id="top"> -->
         <header class="header" name="#header" id="top">
-          <div class="header__inner">
+          <div class="header__inner has-christmas-garland">
+            <div class="christmas-garland" aria-hidden="true">
+              <span class="garland-ornament ornament-red"></span>
+              <span class="garland-ornament ornament-gold"></span>
+              <span class="garland-ornament ornament-red"></span>
+              <span class="garland-ornament ornament-green"></span>
+              <span class="garland-ornament ornament-gold"></span>
+            </div>
             <div class="header__logo">
               <a
                 href="index.html"
@@ -731,7 +821,7 @@
             <!-- Restaurant Name -->
             <!-- ================================= -->
             <h1 class="header__name">
-              <span class="restaurant-name-ar"> كلوب٢١ كافيه </span>
+              <span class="restaurant-name-ar"> كلوب21 كافيه </span>
               <span class="restaurant-name-en"> club21 cafe </span>
             </h1>
             <!-- ================================= -->
@@ -739,7 +829,7 @@
             <!-- ================================= -->
             <div class="header__description">
               <p class="restaurant-description-ar"></p>
-              <p class="restaurant-description-en">Enjoy the mood</p>
+              <p class="restaurant-description-en">Enjoy The Mood</p>
             </div>
             <!-- Language Switcher -->
 
@@ -747,13 +837,12 @@
               class="language-switcher"
               id="language-switcher"
               role="group"
-              aria-label="Switch to English">
+              aria-label="Language">
               <button
                 type="button"
                 class="language-switcher__option active"
                 data-language="ar"
-                aria-label="Arabic"
-                aria-pressed="true">
+                aria-label="Arabic">
                 العربية
               </button>
               <span class="language-switcher__separator" aria-hidden="true">
@@ -763,8 +852,7 @@
                 type="button"
                 class="language-switcher__option"
                 data-language="en"
-                aria-label="English"
-                aria-pressed="false">
+                aria-label="English">
                 English
               </button>
             </div>
@@ -785,7 +873,7 @@
           <div
             class="mobile-language__options"
             id="mobile-language-options"
-            hidden="">
+            hidden>
             <button
               type="button"
               class="language-switcher__option"
@@ -802,11 +890,11 @@
           </div>
         </div>
         <!-- =========================================
-      CATEGORY NAVIGATION
-      ========================================= -->
-        <nav class="category-navigation">
+    CATEGORY NAVIGATION
+    ========================================= -->
+        <nav class="category-navigation hide-in-print">
           <div class="category-navigation__inner">
-            <div id="nav-logo" class="category-navigation__logo is-visible">
+            <div id="nav-logo" class="category-navigation__logo">
               <a
                 href="index.html"
                 class="custom-logo-link"
@@ -824,23 +912,11 @@
             <div class="category-navigation__scroll">
               <a
                 href="#menu-category-97"
-                class="category-link"
+                class="category-link active"
                 data-category-id="97"
                 data-category-target=" menu-category-97">
-                <span class="category-name-ar">
-                  وجبات الافطار
-                  <img
-                    src="wp-content/themes/res/assets/img/c21-gold.png"
-                    class="rm-menu-inline-logo"
-                    alt="Club21" />
-                </span>
-                <span class="category-name-en">
-                  <img
-                    src="wp-content/themes/res/assets/img/c21-gold.png"
-                    class="rm-menu-inline-logo"
-                    alt="Club21" />
-                  Breakfast
-                </span>
+                <span class="category-name-ar"> وجبات الافطار </span>
+                <span class="category-name-en"> Breakfast </span>
               </a>
               <a
                 href="#menu-category-98"
@@ -852,7 +928,7 @@
               </a>
               <a
                 href="#menu-category-99"
-                class="category-link active"
+                class="category-link"
                 data-category-id="99"
                 data-category-target=" menu-category-99">
                 <span class="category-name-ar"> المقبلات </span>
@@ -978,9 +1054,9 @@
                 <span class="category-name-ar">
                   كوكتيلات
                   <img
-                    src="wp-content/themes/res/assets/img/c21-gold.png"
+                    alt="Club21"
                     class="rm-menu-inline-logo"
-                    alt="Club21" />
+                    src="wp-content/themes/res/assets/img/c21-gold.png" />
                 </span>
                 <span class="category-name-en"> Mocktails </span>
               </a>
@@ -1029,10 +1105,10 @@
         </nav>
 
         <!-- =========================================
-      MENU CONTENT
-      ========================================= -->
+    MENU CONTENT
+    ========================================= -->
 
-        <main class="menu__content" style="display: block">
+        <main class="menu__content">
           <section id="menu-category-97" class="menu-category category">
             <!-- category -->
             <!-- category header -->
@@ -1048,21 +1124,9 @@
               </span>
 
               <h2 class="classic-category__title">
-                <span class="category-name-ar">
-                  وجبات الافطار
-                  <img
-                    src="wp-content/themes/res/assets/img/c21-white.png"
-                    class="rm-menu-inline-logo"
-                    alt="Club21" />
-                </span>
+                <span class="category-name-ar"> وجبات الافطار </span>
 
-                <span class="category-name-en">
-                  <img
-                    src="wp-content/themes/res/assets/img/c21-white.png"
-                    class="rm-menu-inline-logo"
-                    alt="Club21" />
-                  Breakfast
-                </span>
+                <span class="category-name-en"> Breakfast </span>
               </h2>
             </header>
             <div
@@ -1074,7 +1138,7 @@
               <div class="img-o"></div>
               <img
                 src="wp-content/themes/res/assets/img/c21-white.png"
-                alt="&lt;c21&gt; Breakfast"
+                alt="Breakfast"
                 loading="lazy" />
             </div>
 
@@ -1346,15 +1410,15 @@
                       style="--item-badge-color: #d97706">
                       <span class="menu-name-ar">
                         وجبة إفطار<img
-                          src="wp-content/themes/res/assets/img/c21-gold.png"
+                          alt="Club21"
                           class="rm-menu-inline-logo"
-                          alt="Club21" />
+                          src="wp-content/themes/res/assets/img/c21-gold.png" />
                       </span>
                       <span class="menu-name-en">
                         <img
-                          src="wp-content/themes/res/assets/img/c21-gold.png"
+                          alt="Club21"
                           class="rm-menu-inline-logo"
-                          alt="Club21" />
+                          src="wp-content/themes/res/assets/img/c21-gold.png" />
                         Breakfast meal
                       </span>
                       <!-- badges -->
@@ -1401,8 +1465,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-98"
             class="menu-category category category--compact">
             <!-- category -->
@@ -1512,7 +1577,7 @@
                   <div class="item__heading">
                     <h3 class="item__name">
                       <span class="menu-name-ar">
-                        بوم فريت بالجبنة السايحة
+                        بومفريت بالجبنة السايحة
                       </span>
                       <span class="menu-name-en">
                         French Fries With Melted Cheese
@@ -1546,8 +1611,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-99" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-99" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -1650,7 +1716,7 @@
                 <div class="item__content">
                   <div class="item__heading">
                     <h3 class="item__name">
-                      <span class="menu-name-ar"> طبق بوم فريت </span>
+                      <span class="menu-name-ar"> طبق بومفريت </span>
                       <span class="menu-name-en"> Pommes Frites </span>
                       <!-- badges -->
                       <!-- badges -->
@@ -1826,14 +1892,55 @@
                   <!-- variations -->
                 </div>
               </article>
+
+              <article class="item">
+                <!-- Product Content -->
+                <div class="item__content">
+                  <div class="item__heading">
+                    <h3 class="item__name">
+                      <span class="menu-name-ar"> هوم فرايز </span>
+                      <span class="menu-name-en"> home fries </span>
+                      <!-- badges -->
+                      <!-- badges -->
+                    </h3>
+
+                    <!-- NORMAL PRODUCT PRICE -->
+                    <span class="menu-item__dots"></span>
+                    <span class="item__price"> 99 </span>
+                  </div>
+
+                  <!-- PRODUCT DESCRIPTION -->
+                  <div class="item__description">
+                    <p class="menu-description-ar">
+                      قطع البطاطس بالفلفل الالوان والبصل وخلطه
+                      <img
+                        alt="Club21"
+                        class="rm-menu-inline-logo"
+                        src="wp-content/themes/res/assets/img/c21-gold.png" />
+                      بالطريقه المكسيكيه
+                    </p>
+                    <p class="menu-description-en">
+                      Potato wedges with bell peppers, onions, and the
+                      <img
+                        alt="Club21"
+                        class="rm-menu-inline-logo"
+                        src="wp-content/themes/res/assets/img/c21-gold.png" />
+                      Mexican-style seasoning blend.
+                    </p>
+                  </div>
+
+                  <!-- variations -->
+                </div>
+              </article>
             </div>
             <!-- /category -->
 
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-100" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-100" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -2060,8 +2167,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-102" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-102" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -2234,15 +2342,15 @@
                       <span class="menu-name-ar">
                         برجر
                         <img
-                          src="wp-content/themes/res/assets/img/c21-gold.png"
+                          alt="Club21"
                           class="rm-menu-inline-logo"
-                          alt="Club21" />
+                          src="wp-content/themes/res/assets/img/c21-gold.png" />
                       </span>
                       <span class="menu-name-en">
                         <img
-                          src="wp-content/themes/res/assets/img/c21-gold.png"
+                          alt="Club21"
                           class="rm-menu-inline-logo"
-                          alt="Club21" />
+                          src="wp-content/themes/res/assets/img/c21-gold.png" />
                         Burger
                       </span>
                       <!-- badges -->
@@ -2275,8 +2383,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-103"
             class="menu-category category category--compact">
             <!-- category -->
@@ -2512,8 +2621,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-101" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-101" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -2750,16 +2860,16 @@
                   <div class="item__description">
                     <p class="menu-description-ar">
                       صدور الدجاج مع صوص الكاري المميز من<img
-                        src="wp-content/themes/res/assets/img/c21-gold.png"
+                        alt="Club21"
                         class="rm-menu-inline-logo"
-                        alt="Club21" />
+                        src="wp-content/themes/res/assets/img/c21-gold.png" />
                     </p>
                     <p class="menu-description-en">
                       Tender chicken breast chunks simmered in
                       <img
-                        src="wp-content/themes/res/assets/img/c21-gold.png"
+                        alt="Club21"
                         class="rm-menu-inline-logo"
-                        alt="Club21" />
+                        src="wp-content/themes/res/assets/img/c21-gold.png" />
                       curry blend
                     </p>
                   </div>
@@ -3003,8 +3113,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-104" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-104" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -3398,16 +3509,16 @@
                     <p class="menu-description-ar">
                       صوص اللحم المفروم في صلصة
                       <img
-                        src="wp-content/themes/res/assets/img/c21-gold.png"
+                        alt="Club21"
                         class="rm-menu-inline-logo"
-                        alt="Club21" />
+                        src="wp-content/themes/res/assets/img/c21-gold.png" />
                     </p>
                     <p class="menu-description-en">
                       A minced meat in
                       <img
-                        src="wp-content/themes/res/assets/img/c21-gold.png"
+                        alt="Club21"
                         class="rm-menu-inline-logo"
-                        alt="Club21" />
+                        src="wp-content/themes/res/assets/img/c21-gold.png" />
                       sauce
                     </p>
                   </div>
@@ -3421,8 +3532,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-105" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-105" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -3877,8 +3989,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-106" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-106" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -4122,8 +4235,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-107" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-107" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -4356,8 +4470,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-108" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-108" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -4587,8 +4702,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-109"
             class="menu-category category category--compact">
             <!-- category -->
@@ -4780,8 +4896,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-110"
             class="menu-category category category--compact">
             <!-- category -->
@@ -4923,8 +5040,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-111" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-111" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -5265,8 +5383,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-112"
             class="menu-category category category--compact">
             <!-- category -->
@@ -5311,23 +5430,9 @@
                   <div class="item__heading">
                     <h3 class="item__name">
                       <span class="menu-name-ar">
-                        المشروبات الغازية
-                        <img
-                          draggable="false"
-                          role="img"
-                          class="emoji"
-                          alt="🥤"
-                          src="https://s.w.org/images/core/emoji/17.0.2/svg/1f964.svg" />⋆｡˚
+                        المشروبات الغازية 🥤⋆｡˚
                       </span>
-                      <span class="menu-name-en">
-                        Carbonated Sodas
-                        <img
-                          draggable="false"
-                          role="img"
-                          class="emoji"
-                          alt="🥤"
-                          src="https://s.w.org/images/core/emoji/17.0.2/svg/1f964.svg" />⋆｡˚
-                      </span>
+                      <span class="menu-name-en"> Carbonated Sodas 🥤⋆｡˚ </span>
                       <!-- badges -->
                       <!-- badges -->
                     </h3>
@@ -5459,8 +5564,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-113" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-113" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -5659,24 +5765,6 @@
                     <!-- NORMAL PRODUCT PRICE -->
                     <span class="menu-item__dots"></span>
                     <span class="item__price"> 109 </span>
-                  </div>
-                </div>
-              </article>
-
-              <article class="item item--compact">
-                <!-- Product Content -->
-                <div class="item__content">
-                  <div class="item__heading">
-                    <h3 class="item__name">
-                      <span class="menu-name-ar"> هوت شوكوليت </span>
-                      <span class="menu-name-en"> Hot Chocolate </span>
-                      <!-- badges -->
-                      <!-- badges -->
-                    </h3>
-
-                    <!-- NORMAL PRODUCT PRICE -->
-                    <span class="menu-item__dots"></span>
-                    <span class="item__price"> 90 </span>
                   </div>
                 </div>
               </article>
@@ -5954,14 +6042,105 @@
                   </div>
                 </div>
               </article>
+
+              <article class="item item--compact">
+                <!-- Product Content -->
+                <div class="item__content">
+                  <div class="item__heading">
+                    <h3
+                      class="item__name has-badges badge-popular"
+                      data-item-badges=""
+                      data-item-badges-ar="الأكثر طلباً"
+                      data-item-badges-en="Popular"
+                      style="--item-badge-color: #d97706">
+                      <span class="menu-name-ar"> هوت شوكوليت </span>
+                      <span class="menu-name-en"> Hot Chocolate </span>
+                      <!-- badges -->
+
+                      <span
+                        class="menu-name-ar badge badge-pill"
+                        style="background-color: #d97706">
+                        <i class="fa-solid fa-fire" aria-hidden="true"></i>
+                        الأكثر طلباً
+                      </span>
+
+                      <span
+                        class="menu-name-en badge badge-pill"
+                        style="background-color: #d97706">
+                        <i class="fa-solid fa-fire" aria-hidden="true"></i>
+                        Popular
+                      </span>
+                      <!-- badges -->
+                    </h3>
+
+                    <!-- NORMAL PRODUCT PRICE -->
+                    <span class="menu-item__dots"></span>
+                    <span class="item__price"> 90 </span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="item">
+                <!-- Product Content -->
+                <div class="item__content">
+                  <div class="item__heading">
+                    <h3
+                      class="item__name has-badges badge-new"
+                      data-item-badges=""
+                      data-item-badges-ar="جديد"
+                      data-item-badges-en="New"
+                      style="--item-badge-color: #15803d">
+                      <span class="menu-name-ar">
+                        هوت شوكوليت
+                        <img
+                          alt="Club21"
+                          class="rm-menu-inline-logo"
+                          src="wp-content/themes/res/assets/img/c21-gold.png" />
+                      </span>
+                      <span class="menu-name-en">
+                        hot chocolate
+                        <img
+                          alt="Club21"
+                          class="rm-menu-inline-logo"
+                          src="wp-content/themes/res/assets/img/c21-gold.png" />
+                      </span>
+                      <!-- badges -->
+
+                      <span
+                        class="menu-name-ar badge badge-pill"
+                        style="background-color: #15803d">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        جديد
+                      </span>
+
+                      <span
+                        class="menu-name-en badge badge-pill"
+                        style="background-color: #15803d">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        New
+                      </span>
+                      <!-- badges -->
+                    </h3>
+
+                    <!-- NORMAL PRODUCT PRICE -->
+                    <span class="menu-item__dots"></span>
+                    <span class="item__price"> 110 </span>
+                  </div>
+
+                  <!-- PRODUCT DESCRIPTION -->
+
+                  <!-- variations -->
+                </div>
+              </article>
             </div>
             <!-- /category -->
 
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-117"
             class="menu-category category category--compact">
             <!-- category -->
@@ -6357,8 +6536,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-118"
             class="menu-category category category--compact">
             <!-- category -->
@@ -6718,8 +6898,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-114" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-114" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -6734,9 +6915,9 @@
                 <span class="category-name-ar">
                   كوكتيلات
                   <img
-                    src="wp-content/themes/res/assets/img/c21-white.png"
+                    alt="Club21"
                     class="rm-menu-inline-logo"
-                    alt="Club21" />
+                    src="wp-content/themes/res/assets/img/c21-white.png" />
                 </span>
 
                 <span class="category-name-en"> Mocktails </span>
@@ -7084,7 +7265,7 @@
                 </div>
               </article>
 
-              <article class="item del">
+              <article class="item d-none del">
                 <!-- Product Content -->
                 <div class="item__content">
                   <div class="item__heading">
@@ -7309,8 +7490,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-116"
             class="menu-category category category--compact">
             <!-- category -->
@@ -7546,8 +7728,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section
             id="menu-category-115"
             class="menu-category category category--compact">
             <!-- category -->
@@ -7997,8 +8180,9 @@
             <a href="#top" class="move-top p-2 m-2"
               ><i class="fa-regular fa-circle-up"></i
             ></a>
-            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> --> </section
-          ><section id="menu-category-119" class="menu-category category">
+            <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
+          </section>
+          <section id="menu-category-119" class="menu-category category">
             <!-- category -->
             <!-- category header -->
 
@@ -8166,10 +8350,11 @@
               ><i class="fa-regular fa-circle-up"></i
             ></a>
             <!-- <span class="text-center d-block">──────── ୨୧ ୨୧ ────────</span> -->
-          </section></main
-        >
+          </section>
+        </main>
       </div>
     </div>
+
     <!-- </main> -->
 
     <script type="speculationrules">
@@ -8206,16 +8391,19 @@
     </script>
     <script
       id="bootstrap-js"
-      src="https://cdn.jsdelivr.net/npm/bootstrap%405.3.8/dist/js/bootstrap.bundle.minb1bb.js?ver=5.3.8"></script>
+      src="../cdn.jsdelivr.net/npm/bootstrap%405.3.8/dist/js/bootstrap.bundle.minb1bb.js?ver=5.3.8"></script>
     <script
       id="restaurant-menu-js-js"
-      src="wp-content/themes/res/assets/js/menua077.js"></script>
+      src="wp-content/themes/res/assets/js/menu4b31.js?ver=1.0.0-273363729"></script>
     <script
       id="restaurant-menu-lang-js"
-      src="wp-content/themes/res/assets/js/lang-switchercea6.js"></script>
+      src="wp-content/themes/res/assets/js/lang-switcherf3c9.js?ver=1.0.0-1299511967"></script>
     <script
       id="restaurant-masonry-js"
-      src="wp-content/themes/res/assets/js/masonrybbae.js"></script>
+      src="wp-content/themes/res/assets/js/masonry9211.js?ver=1.0.0-1977128571"></script>
+    <script
+      id="restaurant-menu-christmas-js"
+      src="wp-content/themes/res/assets/js/christmasbbec.js?ver=1.0.0-1673424809"></script>
     <script id="wp-emoji-settings" type="application/json">
       {
         "baseUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/",
@@ -8223,7 +8411,7 @@
         "svgUrl": "https://s.w.org/images/core/emoji/17.0.2/svg/",
         "svgExt": ".svg",
         "source": {
-          "concatemoji": "https://club21-cafe.github.io/scan/wp-includes/js/wp-emoji-release.min.js"
+          "concatemoji": "https://club21-cafe.github.io/scan/wp-includes/js/wp-emoji-release.min.js?ver=7.2"
         }
       }
     </script>
@@ -8233,16 +8421,16 @@
         t = document.querySelector(e);
       if (!(t instanceof HTMLScriptElement))
         throw new Error("Element missing: " + e);
-      const r = JSON.parse(t.text),
-        s = ((window._wpemojiSettings = r), "wpEmojiSettingsSupports"),
-        o = ["flag", "emoji"];
-      function i(e) {
+      const o = JSON.parse(t.text),
+        s = ((window._wpemojiSettings = o), "wpEmojiSettingsSupports"),
+        i = ["flag", "emoji"];
+      function c(e) {
         try {
           var t = { supportTests: e, timestamp: new Date().valueOf() };
           sessionStorage.setItem(s, JSON.stringify(t));
         } catch (e) {}
       }
-      function c(e, t, n) {
+      function p(e, t, n) {
         (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
           e.fillText(t, 0, 0));
         t = new Uint32Array(
@@ -8255,7 +8443,7 @@
         );
         return t.every((e, t) => e === r[t]);
       }
-      function p(e, t) {
+      function f(e, t) {
         (e.clearRect(0, 0, e.canvas.width, e.canvas.height),
           e.fillText(t, 0, 0));
         var n = e.getImageData(16, 16, 1, 1);
@@ -8282,95 +8470,105 @@
                     "\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f",
                   );
           case "emoji":
-            return !r(e, "\ud83e\u1fac8");
+            return !r(e, "\ud83e\udec8");
         }
-        return !1;
       }
-      function f(e, t, n, r) {
+      function l(e, t, n, r) {
         let a;
-        const s = (a =
+        if (
+          !(a = (
             "undefined" != typeof WorkerGlobalScope &&
             self instanceof WorkerGlobalScope
               ? new OffscreenCanvas(300, 150)
-              : document.createElement("canvas")).getContext("2d", {
-            willReadFrequently: !0,
-          }),
-          o = ((s.textBaseline = "top"), (s.font = "600 32px Arial"), {});
+              : document.createElement("canvas")
+          ).getContext("2d", { willReadFrequently: !0 }))
+        )
+          throw new Error(
+            "Unable to obtain a 2D context for the emoji support tests.",
+          );
+        ((a.textBaseline = "top"), (a.font = "600 32px Arial"));
+        const o = {};
         return (
           e.forEach((e) => {
-            o[e] = t(s, e, n, r);
+            o[e] = t(a, e, n, r);
           }),
           o
         );
       }
-      function a(e) {
+      function g(e) {
         var t = document.createElement("script");
         ((t.src = e), (t.defer = !0), document.head.appendChild(t));
       }
-      ((r.supports = { everything: !0, everythingExceptFlag: !0 }),
+      ((o.supports = { everything: !0, everythingExceptFlag: !0 }),
         new Promise((t) => {
-          let n = (function () {
+          var e = (function () {
             try {
-              var e = JSON.parse(sessionStorage.getItem(s));
+              var e = sessionStorage.getItem(s);
+              if (null === e) return null;
+              var t = JSON.parse(e);
               if (
-                "object" == typeof e &&
-                "number" == typeof e.timestamp &&
-                new Date().valueOf() < e.timestamp + 604800 &&
-                "object" == typeof e.supportTests
+                "object" == typeof t &&
+                "number" == typeof t.timestamp &&
+                new Date().valueOf() < t.timestamp + 604800 &&
+                "object" == typeof t.supportTests
               )
-                return e.supportTests;
+                return t.supportTests;
             } catch (e) {}
             return null;
           })();
-          if (!n) {
+          if (e) t(e);
+          else {
             if (
               "undefined" != typeof Worker &&
               "undefined" != typeof OffscreenCanvas &&
               "undefined" != typeof URL &&
-              URL.createObjectURL &&
+              "function" == typeof URL.createObjectURL &&
               "undefined" != typeof Blob
             )
               try {
-                var e =
+                var n =
                     "postMessage(" +
-                    f.toString() +
+                    l.toString() +
                     "(" +
                     [
-                      JSON.stringify(o),
+                      JSON.stringify(i),
                       u.toString(),
-                      c.toString(),
                       p.toString(),
+                      f.toString(),
                     ].join(",") +
                     "));",
-                  r = new Blob([e], { type: "text/javascript" });
+                  r = new Blob([n], { type: "text/javascript" });
                 const a = new Worker(URL.createObjectURL(r), {
                   name: "wpTestEmojiSupports",
                 });
                 return void (a.onmessage = (e) => {
-                  (i((n = e.data)), a.terminate(), t(n));
+                  (c(e.data), a.terminate(), t(e.data));
                 });
               } catch (e) {}
-            i((n = f(o, u, c, p)));
+            e = l(i, u, p, f);
+            (c(e), t(e));
           }
-          t(n);
         }).then((e) => {
-          for (const n in e)
-            ((r.supports[n] = e[n]),
-              (r.supports.everything = r.supports.everything && r.supports[n]),
-              "flag" !== n &&
-                (r.supports.everythingExceptFlag =
-                  r.supports.everythingExceptFlag && r.supports[n]));
-          var t;
-          ((r.supports.everythingExceptFlag =
-            r.supports.everythingExceptFlag && !r.supports.flag),
-            r.supports.everything ||
-              ((t = r.source || {}).concatemoji
-                ? a(t.concatemoji)
-                : t.wpemoji && t.twemoji && (a(t.twemoji), a(t.wpemoji))));
+          for (const a in e) {
+            var t = a,
+              n = e[t];
+            ((o.supports[t] = n),
+              (o.supports.everything = o.supports.everything && n),
+              "flag" !== t &&
+                (o.supports.everythingExceptFlag =
+                  o.supports.everythingExceptFlag && n));
+          }
+          var r;
+          ((o.supports.everythingExceptFlag =
+            o.supports.everythingExceptFlag && !o.supports.flag),
+            o.supports.everything ||
+              ((r = o.source || {}).concatemoji
+                ? g(r.concatemoji)
+                : r.wpemoji && r.twemoji && (g(r.twemoji), g(r.wpemoji))));
         }));
-      //# sourceURL=wp-includes/js/wp-emoji-loader.min.js
+      //# sourceURL=https://club21-cafe.github.io/scan/wp-includes/js/wp-emoji-loader.min.js
     </script>
   </body>
 
-  <!-- Mirrored from http://c213.local/ by HTTrack Website Copier/3.x [XR&CO], Wed, 18 Nov 2026 23:22:01 GMT -->
+  <!-- Mirrored from https://club21-cafe.github.io/scan/ by HTTrack Website Copier/3.x [XR&CO], Mon, 14 Dec 2026 17:45:19 GMT -->
 </html>
