@@ -1,0 +1,116 @@
+dialog.rm-fireworks {
+  display:none;
+  position:fixed;
+  inset:0;
+  margin:0;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  padding:0;
+  border:none;
+  overflow:hidden;
+  color:#ffe8b6;
+  background:radial-gradient(ellipse at 50% 115%,#912643 0%,#3c1028 40%,#0f0a1c 83%);
+  text-align:center;
+}
+dialog.rm-fireworks[open] {
+  display:grid;
+  place-items:center;
+  animation:rm-ny-exit 1s ease 4s forwards;
+}
+.rm-fireworks::backdrop {background:transparent}
+.rm-fireworks canvas {position:absolute;inset:0;width:100%;height:100%}
+#rm-ny-wish {
+  position:relative;
+  filter:drop-shadow(0 3px 18px #1b0515);
+  pointer-events:none;
+}
+.rm-fireworks .rm-wish {
+  font:italic clamp(24px,8vmin,68px)/1.35 Georgia,serif;
+  color:#fff1d7;
+  text-transform:none;
+}
+.rm-fireworks .rm-year {
+  font:normal min(33vw,32vh,250px)/1 'Times New Roman',serif;
+  letter-spacing:-.055em;
+  padding-right:.055em;
+  color:#ffdf96;
+  background:linear-gradient(168deg,#a35422 4%,#ffd890 28%,#fffbe5 41%,#eab462 55%,#bc7637 68%,#ffedb6 82%);
+  background-clip:text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.rm-fireworks .rm-ornament {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  font:26px/1.3 Georgia,serif;
+}
+.rm-ornament::before,.rm-ornament::after {
+  content:"";
+  width:min(20vw,140px);
+  height:1px;
+  background:linear-gradient(90deg,transparent,#ffd189);
+}
+.rm-ornament::after {transform:rotate(180deg)}
+.rm-fireworks button {
+  position:absolute;
+  bottom:max(5%,env(safe-area-inset-bottom));
+  border:1px solid #ffe0ac91;
+  border-radius:32px;
+  color:#ffedcf;
+  background:#21091bcc;
+  font:500 14px/1.3 Arial,sans-serif;
+  text-transform:none;
+  padding:13px 26px;
+  cursor:pointer;
+}
+.rm-fireworks button:focus-visible {outline:2px solid white;outline-offset:4px}
+@keyframes rm-ny-exit {to{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  dialog.rm-fireworks[open]{animation:none}
+}
+@media print {dialog.rm-fireworks[open]{display:none}}
+
+.rm-gold-sky {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 100;
+  animation: rm-gold-appear .65s ease both;
+}
+.rm-gold-sky i {
+  position: absolute;
+  left: var(--x);
+  top: -20px;
+  width: var(--size);
+  height: calc(var(--size) * 2.25);
+  border-radius: 1px;
+  background: linear-gradient(120deg,#a55b09,#ffda65 45%,#fff1ae 55%,#c78815 80%);
+  opacity: var(--alpha);
+  animation: rm-gold-fall var(--period) linear var(--offset) infinite;
+}
+.rm-gold-sky .rm-gold-star {
+  top: var(--y);
+  height: var(--size);
+  background: #d69a21;
+  clip-path: polygon(50% 0,60% 38%,100% 50%,60% 62%,50% 100%,40% 62%,0 50%,40% 38%);
+  animation-name: rm-gold-twinkle;
+  animation-timing-function: ease-in-out;
+}
+@keyframes rm-gold-appear {from {opacity:0} to {opacity:1}}
+@keyframes rm-gold-fall {
+  from {transform:translate3d(0,0,0) rotate(0) rotateY(0)}
+  50% {transform:translate3d(var(--drift),52vh,0) rotate(200deg) rotateY(540deg)}
+  to {transform:translate3d(0,calc(100vh + 45px),0) rotate(400deg) rotateY(1080deg)}
+}
+@keyframes rm-gold-twinkle {
+  0%, 85%, 100% {opacity:0; transform:scale(.25)}
+  38% {opacity:.95; transform:scale(1.1)}
+}
+@media print, (prefers-reduced-motion: reduce) {
+  .rm-gold-sky {display:none}
+}
